@@ -38,7 +38,7 @@ jobs:
       # Same as the Dockerfile: torch from the CPU wheel index first.
       - name: Install dependencies
         run: |
-          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install --index-url https://download.pytorch.org/whl/cpu -r requirements-torch.txt
           pip install -r requirements.txt httpx2
 
       - name: Compile

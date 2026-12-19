@@ -1,0 +1,5 @@
+# Installed from the CPU wheel index (see Dockerfile and ci.yml): the default
+# index pulls the multi-GB CUDA build. Pinned so every build gets the same
+# torch and Dependabot (pip, 3-day cooldown) proposes the bumps.
+torch==2.15.0
+torchaudio==2.11.1

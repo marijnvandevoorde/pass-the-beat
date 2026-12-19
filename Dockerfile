@@ -11,9 +11,10 @@ WORKDIR /app
 
 # torch + torchaudio from the CPU wheel index — the default PyPI index
 # pulls the multi-GB CUDA build, which this CPU-only sidecar never uses.
+COPY requirements-torch.txt .
 RUN pip install --no-cache-dir \
         --index-url https://download.pytorch.org/whl/cpu \
-        torch torchaudio
+        -r requirements-torch.txt
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt

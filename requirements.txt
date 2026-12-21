@@ -1,4 +1,4 @@
-fastapi==0.168.1
+fastapi==0.168.3
 uvicorn[standard]==0.58.0
 numpy>=2.5.5,<2.6
 # torch / torchaudio are pinned in requirements-torch.txt, installed

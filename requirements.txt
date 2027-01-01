@@ -1,6 +1,6 @@
 fastapi==0.170.1
 uvicorn[standard]==0.58.0
-numpy>=2.5.5,<2.6
+numpy>=2.6.0,<2.7
 # torch / torchaudio are pinned in requirements-torch.txt, installed
 # separately from the CPU wheel index (the default index pulls the CUDA build).
 # Pinned to a commit: a newer model or post-processing changes every grid.
